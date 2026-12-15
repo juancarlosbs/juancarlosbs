@@ -1,32 +1,19 @@
-## Hi, I'm Juan Carlos | Full Stack Dev
+# Juan Carlos
 
+Senior Full-Stack Engineer in São Paulo. Day job in core fintech systems (loan origination, KYC/liveness, digital signatures across 1,000+ branches). Outside work, I build fast native developer tools and agent infrastructure.
 
+## Building & maintaining
 
-<img align="right" width="300" height="350" src="https://github.com/user-attachments/assets/c2861662-31b9-472e-b6a4-0b38cfdfd88b" />
+- [surf](https://github.com/juancarlosbs/surf) — Rust CLI that drives Chromium over raw CDP for AI coding agents. ~300-token @ref snapshots, ~40-token --diff updates, ~4ms per call, no daemon.
+- [hex](https://github.com/juancarlosbs/hex) — Native REST & SOAP client in Rust + Tauri. Parses WSDLs into forms so you don't edit XML by hand, with DNS/TCP/TLS/TTFB timing breakdowns.
+- [lunetta](https://github.com/joaopcm/lunetta) (with [@joaopcm](https://github.com/joaopcm)) — Native macOS screen capture and local OCR in Swift. 18 MB idle memory vs CleanShot X's 57 MB.
 
-I'm a full-stack software engineer and I like to explore different areas of technology. I've always been curious and I'm always looking to learn something new, whether it's about development, software architecture or even non-programming subjects.  
+## Previously
 
-I'm currently working on an **application to manage service scheduling** and a **financial control** app, where I'm applying what I've learned to create practical and efficient solutions.
+Co-founded Vain (NestJS, Next.js, PostgreSQL, Redis, Stripe Connect) — processed 5,000+ bookings with real-time slot optimization and direct payouts.
 
-### 🚀 **Tech Stack**  
-- **Linguagens:** JavaScript, TypeScript, Python  
-- **Front-end:** React, Next.js, Tailwind CSS  
-- **Back-end:** Node.js, Express, NestJS  
-- **Database:** PostgreSQL, MongoDB, Redis  
-- **DevOps:** Docker, GitHub Actions
+## Writing & links
 
-### 🏆 **Highlighted Projects**
+Notebook & projects: [juancarlosbs.dev](https://www.juancarlosbs.dev/en)
 
-- 📅 [Vain](https://usevain.com.br/) - Application to manage service scheduling.
-
-### Besides the code...
-
-A dev can't live on programming alone! Outside of work, I'm an amateur racing driver and passionate about motorsport. I like challenges and testing my limits on the track, whether on asphalt or in a simulator.  
-
-I also enjoy games, especially those that require strategy or skill, such as racing simulators, RPGs and competitive games. And when I'm not programming, playing or accelerating, I'm probably training or following sports.
-
-### Shall we talk? 
-If you want to chat about technology, motorsport or games, just give us a call!
-
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/mejuancarlosbs/)
-[![Instagram Badge](https://img.shields.io/badge/-Instagram-e4405f?style=flat-square&logo=Instagram&logoColor=white)](https://www.instagram.com/_juancarlosbs/)
+[LinkedIn](https://www.linkedin.com/in/mejuancarlosbs) · [X](https://x.com/me_juancarlosbs) · me.juancarlosbs@gmail.com
